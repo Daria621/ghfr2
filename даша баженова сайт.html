@@ -1,0 +1,1793 @@
+<!DOCTYPE html>
+<!-- saved from url=(0090)file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html -->
+<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кухни Арбеково | Премиум кухни на заказ</title>
+  <meta name="description" content="Изготовление кухонь премиум-класса в Арбеково. Замер, дизайн-проект, доставка и сборка.">
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./даша баженова сайт_files/css2" rel="stylesheet">
+  <style>
+    /* ===== CSS VARIABLES & RESET ===== */
+    :root {
+      --bg-primary: #ffffff;
+      --bg-secondary: #f8f6f3;
+      --bg-tertiary: #ebe8e4;
+      --text-primary: #2d2d2d;
+      --text-secondary: #5a5a5a;
+      --text-light: #888888;
+      --accent: #c9a97e;
+      --accent-hover: #b59466;
+      --border: #e0dcd8;
+      --shadow: 0 4px 20px rgba(0,0,0,0.08);
+      --shadow-hover: 0 8px 30px rgba(0,0,0,0.12);
+      --radius: 12px;
+      --radius-sm: 8px;
+      --spacing-xs: 8px;
+      --spacing-sm: 16px;
+      --spacing-md: 24px;
+      --spacing-lg: 40px;
+      --spacing-xl: 64px;
+      --container: 1280px;
+      --transition: all 0.3s ease;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; transition: var(--transition); }
+    ul { list-style: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+    /* ===== UTILITIES ===== */
+    .container {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 var(--spacing-md);
+    }
+
+    .section { padding: var(--spacing-xl) 0; }
+    .section-title {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: var(--spacing-lg);
+      text-align: center;
+      position: relative;
+    }
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 3px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 32px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+      font-size: 1rem;
+    }
+    .btn:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--accent);
+      color: var(--accent);
+    }
+    .btn-outline:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn-sm { padding: 10px 20px; font-size: 0.9rem; }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .badge-new { background: #e8f4e8; color: #2e7d32; }
+    .badge-sale { background: #ffebee; color: #c62828; }
+
+    .rating {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      color: #ffc107;
+      font-size: 0.9rem;
+    }
+    .rating span { color: var(--text-secondary); margin-left: 4px; }
+
+    /* ===== HEADER ===== */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: var(--spacing-sm) 0;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--spacing-md);
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+    .logo-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--accent);
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      color: white;
+      font-weight: bold;
+    }
+    .nav {
+      display: flex;
+      gap: var(--spacing-md);
+      align-items: center;
+    }
+    .nav-link {
+      font-weight: 500;
+      padding: 8px 4px;
+      position: relative;
+    }
+    .nav-link:hover, .nav-link.active {
+      color: var(--accent);
+    }
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: var(--spacing-sm);
+    }
+    .header-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--bg-secondary);
+      transition: var(--transition);
+      font-size: 1.1rem;
+    }
+    .header-btn:hover {
+      background: var(--accent);
+      color: white;
+    }
+    .header-btn.cart { position: relative; }
+    .header-btn.cart::after {
+      content: '2';
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      width: 20px;
+      height: 20px;
+      background: var(--accent);
+      color: white;
+      border-radius: 50%;
+      font-size: 0.75rem;
+      display: grid;
+      place-items: center;
+      font-weight: 600;
+    }
+    .mobile-toggle {
+      display: none;
+      font-size: 1.5rem;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+      padding: var(--spacing-xl) 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--spacing-lg);
+      align-items: center;
+    }
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: var(--spacing-md);
+    }
+    .hero-content p {
+      font-size: 1.2rem;
+      color: var(--text-secondary);
+      margin-bottom: var(--spacing-lg);
+      max-width: 500px;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: var(--spacing-sm);
+      flex-wrap: wrap;
+    }
+    .hero-image {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-hover);
+    }
+    .hero-image img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .hero-image:hover img { transform: scale(1.03); }
+
+    /* ===== ADVANTAGES ===== */
+    .advantages {
+      background: var(--bg-primary);
+    }
+    .advantages-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: var(--spacing-md);
+    }
+    .advantage-card {
+      text-align: center;
+      padding: var(--spacing-lg) var(--spacing-md);
+      border-radius: var(--radius);
+      background: var(--bg-secondary);
+      transition: var(--transition);
+    }
+    .advantage-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+    .advantage-icon {
+      width: 60px;
+      height: 60px;
+      margin: 0 auto var(--spacing-sm);
+      background: var(--accent);
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      color: white;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    .advantage-card h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: var(--spacing-xs);
+    }
+    .advantage-card p {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    /* ===== CATEGORIES ===== */
+    .categories-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: var(--spacing-md);
+    }
+    .category-card {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      height: 280px;
+      cursor: pointer;
+      group: hover;
+    }
+    .category-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .category-card:hover img { transform: scale(1.1); }
+    .category-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+      display: flex;
+      align-items: flex-end;
+      padding: var(--spacing-md);
+      color: white;
+    }
+    .category-overlay h3 {
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+
+    /* ===== BESTSELLERS ===== */
+    .bestsellers {
+      background: var(--bg-secondary);
+    }
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: var(--spacing-md);
+    }
+    .product-card {
+      background: var(--bg-primary);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-hover);
+    }
+    .product-image {
+      position: relative;
+      height: 220px;
+      overflow: hidden;
+      background: var(--bg-tertiary);
+    }
+    .product-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .product-card:hover .product-image img { transform: scale(1.08); }
+    .product-badges {
+      position: absolute;
+      top: var(--spacing-sm);
+      left: var(--spacing-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .product-content {
+      padding: var(--spacing-md);
+    }
+    .product-title {
+      font-weight: 600;
+      margin-bottom: var(--spacing-xs);
+      font-size: 1.05rem;
+    }
+    .product-price {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: var(--spacing-xs) 0;
+    }
+    .price-current {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .price-old {
+      color: var(--text-light);
+      text-decoration: line-through;
+      font-size: 0.95rem;
+    }
+    .product-actions {
+      display: flex;
+      gap: var(--spacing-xs);
+      margin-top: var(--spacing-sm);
+    }
+    .btn-add {
+      flex: 1;
+      padding: 10px;
+      background: var(--accent);
+      color: white;
+      border-radius: var(--radius-sm);
+      font-weight: 500;
+      transition: var(--transition);
+    }
+    .btn-add:hover { background: var(--accent-hover); }
+    .btn-wishlist {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-secondary);
+      display: grid;
+      place-items: center;
+      transition: var(--transition);
+    }
+    .btn-wishlist:hover {
+      background: var(--accent);
+      color: white;
+    }
+
+    /* ===== REVIEWS ===== */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--spacing-md);
+    }
+    .review-card {
+      background: var(--bg-secondary);
+      border-radius: var(--radius);
+      padding: var(--spacing-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-sm);
+    }
+    .review-header {
+      display: flex;
+      align-items: center;
+      gap: var(--spacing-sm);
+    }
+    .review-avatar {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: grid;
+      place-items: center;
+      color: white;
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+    .review-info h4 { font-weight: 600; }
+    .review-info p { font-size: 0.9rem; color: var(--text-light); }
+    .review-text {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+    .review-media {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-top: var(--spacing-xs);
+    }
+    .review-media img, .review-media video {
+      width: 100%;
+      height: 70px;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      background: var(--bg-tertiary);
+    }
+
+    /* ===== CATALOG PAGE (hidden by default) ===== */
+    .page { display: none; }
+    .page.active { display: block; }
+    
+    .catalog-layout {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: var(--spacing-lg);
+      margin-top: var(--spacing-md);
+    }
+    .filters {
+      background: var(--bg-secondary);
+      border-radius: var(--radius);
+      padding: var(--spacing-md);
+      height: fit-content;
+      position: sticky;
+      top: 100px;
+    }
+    .filter-group {
+      margin-bottom: var(--spacing-md);
+      padding-bottom: var(--spacing-md);
+      border-bottom: 1px solid var(--border);
+    }
+    .filter-group:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    .filter-title {
+      font-weight: 600;
+      margin-bottom: var(--spacing-sm);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+    .filter-options {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .filter-option {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+    .filter-option input { accent-color: var(--accent); }
+    .price-range {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .price-range input {
+      flex: 1;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+    }
+    .sort-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: var(--spacing-md);
+      flex-wrap: wrap;
+      gap: var(--spacing-sm);
+    }
+    .view-toggle {
+      display: flex;
+      gap: 4px;
+      background: var(--bg-secondary);
+      padding: 4px;
+      border-radius: var(--radius-sm);
+    }
+    .view-btn {
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      transition: var(--transition);
+    }
+    .view-btn.active {
+      background: var(--accent);
+      color: white;
+    }
+    .sort-select {
+      padding: 10px 16px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      background: var(--bg-primary);
+      font-size: 0.95rem;
+    }
+
+    /* ===== PRODUCT PAGE ===== */
+    .product-detail {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--spacing-lg);
+      margin-top: var(--spacing-md);
+    }
+    .product-gallery {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-sm);
+    }
+    .gallery-main {
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--bg-secondary);
+      height: 450px;
+      display: grid;
+      place-items: center;
+      position: relative;
+    }
+    .gallery-main img {
+      max-width: 90%;
+      max-height: 90%;
+      object-fit: contain;
+    }
+    .gallery-thumbs {
+      display: flex;
+      gap: var(--spacing-xs);
+      overflow-x: auto;
+      padding-bottom: 4px;
+    }
+    .gallery-thumbs img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: var(--transition);
+    }
+    .gallery-thumbs img.active, .gallery-thumbs img:hover {
+      border-color: var(--accent);
+    }
+    .btn-3d {
+      position: absolute;
+      bottom: var(--spacing-sm);
+      right: var(--spacing-sm);
+      padding: 8px 16px;
+      background: rgba(255,255,255,0.95);
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: var(--shadow);
+    }
+    .btn-3d:hover { background: var(--accent); color: white; }
+
+    .product-info h1 {
+      font-size: 2rem;
+      margin-bottom: var(--spacing-xs);
+    }
+    .product-meta {
+      display: flex;
+      gap: var(--spacing-md);
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      margin-bottom: var(--spacing-md);
+    }
+    .product-price-large {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin: var(--spacing-sm) 0;
+    }
+    .availability {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      background: #e8f5e9;
+      color: #2e7d32;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .availability.out {
+      background: #ffebee;
+      color: #c62828;
+    }
+
+    .product-options {
+      margin: var(--spacing-lg) 0;
+    }
+    .option-group {
+      margin-bottom: var(--spacing-md);
+    }
+    .option-label {
+      font-weight: 600;
+      margin-bottom: var(--spacing-xs);
+      display: block;
+    }
+    .option-values {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .option-value {
+      padding: 8px 16px;
+      border: 2px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 0.95rem;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .option-value:hover, .option-value.active {
+      border-color: var(--accent);
+      background: rgba(201, 169, 126, 0.1);
+    }
+    .color-option {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 2px solid var(--border);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .color-option:hover, .color-option.active {
+      border-color: var(--accent);
+      transform: scale(1.1);
+    }
+
+    .product-actions-large {
+      display: flex;
+      gap: var(--spacing-sm);
+      margin: var(--spacing-lg) 0;
+      flex-wrap: wrap;
+    }
+    .btn-large {
+      padding: 16px 40px;
+      font-size: 1.1rem;
+    }
+
+    .product-tabs {
+      margin-top: var(--spacing-xl);
+    }
+    .tabs-nav {
+      display: flex;
+      gap: var(--spacing-sm);
+      border-bottom: 1px solid var(--border);
+      margin-bottom: var(--spacing-md);
+      overflow-x: auto;
+      padding-bottom: 2px;
+    }
+    .tab-btn {
+      padding: 12px 24px;
+      font-weight: 500;
+      border-bottom: 3px solid transparent;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+    .tab-btn.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+    .tab-content {
+      display: none;
+      animation: fadeIn 0.3s ease;
+    }
+    .tab-content.active { display: block; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .specs-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    .specs-table th, .specs-table td {
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    .specs-table th {
+      width: 40%;
+      font-weight: 600;
+      background: var(--bg-secondary);
+    }
+
+    /* ===== INFO PAGES ===== */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--spacing-lg);
+      margin-top: var(--spacing-md);
+    }
+    .info-card {
+      background: var(--bg-secondary);
+      border-radius: var(--radius);
+      padding: var(--spacing-lg);
+    }
+    .info-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: var(--spacing-sm);
+    }
+    .info-card ul {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: var(--spacing-sm);
+    }
+    .info-card li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.95rem;
+    }
+    .info-card li::before {
+      content: '✓';
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--spacing-lg);
+      margin-top: var(--spacing-md);
+    }
+    .contact-info h3 { margin-bottom: var(--spacing-sm); }
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--spacing-sm);
+      margin-bottom: var(--spacing-md);
+      font-size: 0.95rem;
+    }
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--accent);
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      color: white;
+      flex-shrink: 0;
+    }
+    .contact-form {
+      background: var(--bg-secondary);
+      border-radius: var(--radius);
+      padding: var(--spacing-lg);
+    }
+    .form-group {
+      margin-bottom: var(--spacing-md);
+    }
+    .form-group label {
+      display: block;
+      font-weight: 500;
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+    }
+    .form-control {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 1rem;
+      transition: var(--transition);
+      background: var(--bg-primary);
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(201, 169, 126, 0.2);
+    }
+    textarea.form-control {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--text-primary);
+      color: #fff;
+      padding: var(--spacing-xl) 0 var(--spacing-lg);
+      margin-top: var(--spacing-xl);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr repeat(3, 1fr);
+      gap: var(--spacing-lg);
+      margin-bottom: var(--spacing-lg);
+    }
+    .footer-brand p {
+      color: rgba(255,255,255,0.7);
+      margin: var(--spacing-sm) 0;
+      font-size: 0.95rem;
+    }
+    .footer-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: var(--spacing-sm);
+      position: relative;
+      padding-bottom: var(--spacing-xs);
+    }
+    .footer-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 40px;
+      height: 2px;
+      background: var(--accent);
+    }
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .footer-links a {
+      color: rgba(255,255,255,0.75);
+      font-size: 0.95rem;
+      transition: var(--transition);
+    }
+    .footer-links a:hover {
+      color: var(--accent);
+      transform: translateX(4px);
+    }
+    .footer-bottom {
+      text-align: center;
+      padding-top: var(--spacing-md);
+      border-top: 1px solid rgba(255,255,255,0.1);
+      color: rgba(255,255,255,0.6);
+      font-size: 0.9rem;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1200px) {
+      .advantages-grid, .categories-grid, .products-grid, .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .hero-inner { grid-template-columns: 1fr; text-align: center; }
+      .hero-content p { margin: 0 auto var(--spacing-lg); }
+      .hero-buttons { justify-content: center; }
+      .catalog-layout { grid-template-columns: 1fr; }
+      .filters { position: static; }
+      .product-detail { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 768px) {
+      .nav { display: none; }
+      .mobile-toggle { display: block; }
+      .header-actions { gap: var(--spacing-xs); }
+      .section { padding: var(--spacing-lg) 0; }
+      .section-title { font-size: 1.6rem; }
+      .hero-content h1 { font-size: 2.2rem; }
+      .advantages-grid, .categories-grid, .products-grid, .reviews-grid,
+      .info-grid, .contact-grid, .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .products-grid { grid-template-columns: repeat(2, 1fr); }
+      .product-actions { flex-direction: column; }
+      .btn-large { width: 100%; }
+      .sort-bar { flex-direction: column; align-items: stretch; }
+      .view-toggle { justify-content: center; }
+    }
+
+    @media (max-width: 480px) {
+      .products-grid { grid-template-columns: 1fr; }
+      .hero-image img { height: 350px; }
+      .section-title { font-size: 1.4rem; }
+      .btn { padding: 12px 24px; font-size: 0.95rem; }
+    }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate { animation: slideUp 0.5s ease forwards; }
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.2s; }
+    .delay-3 { animation-delay: 0.3s; }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" class="logo" onclick="showPage(&#39;home&#39;)">
+        <div class="logo-icon">КА</div>
+        <span>Кухни Арбеково</span>
+      </a>
+      
+      <nav class="nav">
+        <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" class="nav-link active" onclick="showPage(&#39;home&#39;)">Главная</a>
+        <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" class="nav-link" onclick="showPage(&#39;catalog&#39;)">Каталог</a>
+        <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" class="nav-link" onclick="showProductPage()">Товары</a>
+        <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" class="nav-link" onclick="showPage(&#39;about&#39;)">О компании</a>
+        <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" class="nav-link" onclick="showPage(&#39;services&#39;)">Услуги</a>
+        <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" class="nav-link" onclick="showPage(&#39;delivery&#39;)">Доставка</a>
+        <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" class="nav-link" onclick="showPage(&#39;contacts&#39;)">Контакты</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button class="header-btn" title="Поиск">🔍</button>
+        <button class="header-btn" title="Избранное">♡</button>
+        <button class="header-btn cart" title="Корзина" onclick="alert(&#39;Корзина: 2 товара на сумму 185 000 ₽&#39;)">🛒</button>
+        <button class="mobile-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+
+    <!-- ===== HOME PAGE ===== -->
+    <section id="home" class="page active">
+      
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-content animate">
+            <h1>Кухни премиум-класса по вашим размерам</h1>
+            <p>Индивидуальный дизайн, европейские материалы, гарантия 5 лет. Создаём кухни, в которых хочется жить.</p>
+            <div class="hero-buttons">
+              <button class="btn btn-large" onclick="showPage(&#39;catalog&#39;)">Подобрать кухню</button>
+              <button class="btn btn-outline btn-large" onclick="showPage(&#39;contacts&#39;)">Заказать звонок</button>
+            </div>
+          </div>
+          <div class="hero-image animate delay-1">
+            <img src="./даша баженова сайт_files/i" alt="Современная кухня">
+          </div>
+        </div>
+      </section>
+
+      <!-- Advantages -->
+      <section class="section advantages">
+        <div class="container">
+          <h2 class="section-title">Почему выбирают нас</h2>
+          <div class="advantages-grid">
+            <div class="advantage-card animate">
+              <div class="advantage-icon">★</div>
+              <h3>Премиум материалы</h3>
+              <p>Используем только сертифицированные материалы от европейских производителей</p>
+            </div>
+            <div class="advantage-card animate delay-1">
+              <div class="advantage-icon">⏱</div>
+              <h3>Срок 21 день</h3>
+              <p>От замера до установки — всего 3 недели. Соблюдаем сроки по договору</p>
+            </div>
+            <div class="advantage-card animate delay-2">
+              <div class="advantage-icon">🛡</div>
+              <h3>Гарантия 5 лет</h3>
+              <p>Полная гарантия на все работы и материалы. Бесплатное сервисное обслуживание</p>
+            </div>
+            <div class="advantage-card animate delay-3">
+              <div class="advantage-icon">💰</div>
+              <h3>Честная цена</h3>
+              <p>Фиксированная смета без скрытых платежей. Рассрочка 0% до 12 месяцев</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories -->
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Популярные категории</h2>
+          <div class="categories-grid">
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" class="category-card animate" onclick="filterByCategory(&#39;гостиная&#39;)">
+              <img src="./даша баженова сайт_files/gostinaya-proekt-3-h-komnatnoi-kvartiry-foto-28.jpg" alt="Гостиная">
+              <div class="category-overlay"><h3>Гостиная</h3></div>
+            </a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" class="category-card animate delay-1" onclick="filterByCategory(&#39;спальня&#39;)">
+              <img src="./даша баженова сайт_files/e5d54afbd5f91a27ca26bc5583903bbc.jpg" alt="Спальня">
+              <div class="category-overlay"><h3>Спальня</h3></div>
+            </a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" class="category-card animate delay-2" onclick="filterByCategory(&#39;кухня&#39;)">
+              <img src="./даша баженова сайт_files/i(1)" alt="Кухня">
+              <div class="category-overlay"><h3>Кухня</h3></div>
+            </a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" class="category-card animate delay-3" onclick="filterByCategory(&#39;детская&#39;)">
+              <img src="./даша баженова сайт_files/b36f226c69cb4c3547f0bd89e4f7de85.jpg" alt="Детская">
+              <div class="category-overlay"><h3>Детская</h3></div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bestsellers -->
+      <section class="section bestsellers">
+        <div class="container">
+          <h2 class="section-title">Хиты продаж</h2>
+          <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card animate">
+              <div class="product-image">
+                <img src="./даша баженова сайт_files/i(2)" alt="Кухня Милана">
+                <div class="product-badges">
+                  <span class="badge badge-new">Новинка</span>
+                </div>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Кухня «Милана»</h3>
+                <div class="rating">★★★★★ <span>(48)</span></div>
+                <div class="product-price">
+                  <span class="price-current">89 900 ₽</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn-add" onclick="addToCart(&#39;Кухня «Милана»&#39;, 89900)">В корзину</button>
+                  <button class="btn-wishlist" title="В избранное">♡</button>
+                </div>
+              </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card animate delay-1">
+              <div class="product-image">
+                <img src="./даша баженова сайт_files/89-01-600x315.jpg" alt="Кухня Вена">
+                <div class="product-badges">
+                  <span class="badge badge-sale">-15%</span>
+                </div>
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Кухня «Вена»</h3>
+                <div class="rating">★★★★★ <span>(124)</span></div>
+                <div class="product-price">
+                  <span class="price-current">124 500 ₽</span>
+                  <span class="price-old">146 000 ₽</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn-add" onclick="addToCart(&#39;Кухня «Вена»&#39;, 124500)">В корзину</button>
+                  <button class="btn-wishlist" title="В избранное">♡</button>
+                </div>
+              </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card animate delay-2">
+              <div class="product-image">
+                <img src="./даша баженова сайт_files/2520a63d162f46191308c303fbb5053e.png" alt="Кухня Сканди">
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Кухня «Сканди»</h3>
+                <div class="rating">★★★★☆ <span>(89)</span></div>
+                <div class="product-price">
+                  <span class="price-current">76 300 ₽</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn-add" onclick="addToCart(&#39;Кухня «Сканди»&#39;, 76300)">В корзину</button>
+                  <button class="btn-wishlist" title="В избранное">♡</button>
+                </div>
+              </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="product-card animate delay-3">
+              <div class="product-image">
+                <img src="./даша баженова сайт_files/orig" alt="Кухня Лофт">
+              </div>
+              <div class="product-content">
+                <h3 class="product-title">Кухня «Лофт»</h3>
+                <div class="rating">★★★★★ <span>(67)</span></div>
+                <div class="product-price">
+                  <span class="price-current">156 000 ₽</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn-add" onclick="addToCart(&#39;Кухня «Лофт»&#39;, 156000)">В корзину</button>
+                  <button class="btn-wishlist" title="В избранное">♡</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews -->
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Отзывы клиентов</h2>
+          <div class="reviews-grid">
+            <div class="review-card animate">
+              <div class="review-header">
+                <div class="review-avatar">А</div>
+                <div class="review-info">
+                  <h4>Анна К.</h4>
+                  <p>г. Пенза • 12 марта 2026</p>
+                </div>
+              </div>
+              <div class="rating">★★★★★</div>
+              <p class="review-text">Заказывали кухню «Милана» — результат превзошёл ожидания! Качество материалов отличное, сборка аккуратная. Менеджер помогла с выбором, учли все пожелания.</p>
+              <div class="review-media">
+                <img src="https://images.unsplash.com/photo-1556906893-2d8fe7b1f5f0?w=400&amp;h=300&amp;fit=crop" alt="Фото 1">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&amp;h=300&amp;fit=crop" alt="Фото 2">
+                <div style="background:var(--bg-tertiary);border-radius:8px;display:grid;place-items:center;color:var(--text-light);font-size:0.8rem">▶ Видео</div>
+              </div>
+            </div>
+            <div class="review-card animate delay-1">
+              <div class="review-header">
+                <div class="review-avatar">Д</div>
+                <div class="review-info">
+                  <h4>Дмитрий П.</h4>
+                  <p>г. Заречный • 3 марта 2026</p>
+                </div>
+              </div>
+              <div class="rating">★★★★★</div>
+              <p class="review-text">Работают профессионалы! Замер бесплатный, дизайн-проект сделали за 2 дня. Уложились в срок, мусор за собой убрали. Рекомендую!</p>
+              <div class="review-media">
+                <img src="https://images.unsplash.com/photo-1556906893-2d8fe7b1f5f0?w=150&amp;h=100&amp;fit=crop" alt="Фото 1">
+                <img src="https://images.unsplash.com/photo-1556906893-2d8fe7b1f5f0?w=150&amp;h=100&amp;fit=crop" alt="Фото 2">
+                <img src="https://images.unsplash.com/photo-1556906893-2d8fe7b1f5f0?w=150&amp;h=100&amp;fit=crop" alt="Фото 3">
+              </div>
+            </div>
+            <div class="review-card animate delay-2">
+              <div class="review-header">
+                <div class="review-avatar">Е</div>
+                <div class="review-info">
+                  <h4>Елена С.</h4>
+                  <p>г. Пенза • 18 февраля 2026</p>
+                </div>
+              </div>
+              <div class="rating">★★★★☆</div>
+              <p class="review-text">Кухня получилась именно такой, как в проекте. Фасады качественные, фурнитура плавная. Единственное — доставка задержалась на день, но предупредили заранее.</p>
+              <div class="review-media">
+                <div style="background:var(--bg-tertiary);border-radius:8px;display:grid;place-items:center;color:var(--text-light);font-size:0.8rem;grid-column:span 3">▶ Смотреть видео-отзыв</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </section>
+
+    <!-- ===== CATALOG PAGE ===== -->
+    <section id="catalog" class="page">
+      <div class="container">
+        <h1 class="section-title" style="margin-top:var(--spacing-lg)">Каталог кухонь</h1>
+        
+        <div class="catalog-layout">
+          <!-- Filters -->
+          <aside class="filters">
+            <div class="filter-group">
+              <div class="filter-title">Цена ▼</div>
+              <div class="price-range">
+                <input type="number" placeholder="От" value="50000">
+                <span>—</span>
+                <input type="number" placeholder="До" value="300000">
+              </div>
+            </div>
+            <div class="filter-group">
+              <div class="filter-title">Материал ▼</div>
+              <div class="filter-options">
+                <label class="filter-option"><input type="checkbox" checked=""> Массив дерева</label>
+                <label class="filter-option"><input type="checkbox" checked=""> МДФ</label>
+                <label class="filter-option"><input type="checkbox"> ЛДСП</label>
+                <label class="filter-option"><input type="checkbox"> Пластик</label>
+              </div>
+            </div>
+            <div class="filter-group">
+              <div class="filter-title">Цвет ▼</div>
+              <div class="filter-options">
+                <label class="filter-option"><input type="checkbox" checked=""> Белый</label>
+                <label class="filter-option"><input type="checkbox" checked=""> Серый</label>
+                <label class="filter-option"><input type="checkbox"> Бежевый</label>
+                <label class="filter-option"><input type="checkbox"> Чёрный</label>
+                <label class="filter-option"><input type="checkbox"> Под дерево</label>
+              </div>
+            </div>
+            <div class="filter-group">
+              <div class="filter-title">Дополнительно ▼</div>
+              <div class="filter-options">
+                <label class="filter-option"><input type="checkbox" checked=""> В наличии</label>
+                <label class="filter-option"><input type="checkbox"> Рейтинг 4.5+</label>
+                <label class="filter-option"><input type="checkbox"> Со скидкой</label>
+              </div>
+            </div>
+            <button class="btn" style="width:100%">Применить фильтры</button>
+          </aside>
+
+          <!-- Products -->
+          <div>
+            <div class="sort-bar">
+              <div class="view-toggle">
+                <button class="view-btn active">Плитка</button>
+                <button class="view-btn">Список</button>
+              </div>
+              <select class="sort-select">
+                <option>По популярности</option>
+                <option>По цене: сначала дешёвые</option>
+                <option>По цене: сначала дорогие</option>
+                <option>По новизне</option>
+                <option>По рейтингу</option>
+              </select>
+            </div>
+
+            <div class="products-grid">
+              <!-- Repeat product cards -->
+              <div class="product-card" onclick="showProductPage()">
+                <div class="product-image">
+                  <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=400&amp;h=300&amp;fit=crop" alt="Кухня">
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">Кухня «Милана»</h3>
+                  <div class="rating">★★★★★ <span>(48)</span></div>
+                  <div class="product-price">
+                    <span class="price-current">89 900 ₽</span>
+                  </div>
+                  <div class="product-actions">
+                    <button class="btn-add">В корзину</button>
+                    <button class="btn-wishlist">♡</button>
+                  </div>
+                </div>
+              </div>
+              <div class="product-card" onclick="showProductPage()">
+                <div class="product-image">
+                  <img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=400&amp;h=300&amp;fit=crop" alt="Кухня">
+                  <span class="badge badge-sale" style="position:absolute;top:12px;left:12px">-15%</span>
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">Кухня «Вена»</h3>
+                  <div class="rating">★★★★★ <span>(124)</span></div>
+                  <div class="product-price">
+                    <span class="price-current">124 500 ₽</span>
+                    <span class="price-old">146 000 ₽</span>
+                  </div>
+                  <div class="product-actions">
+                    <button class="btn-add">В корзину</button>
+                    <button class="btn-wishlist">♡</button>
+                  </div>
+                </div>
+              </div>
+              <div class="product-card" onclick="showProductPage()">
+                <div class="product-image">
+                  <img src="https://images.unsplash.com/photo-1556906781-9a8b7c8f3c8e?w=400&amp;h=300&amp;fit=crop" alt="Кухня">
+                  <span class="badge badge-new" style="position:absolute;top:12px;left:12px">Новинка</span>
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">Кухня «Сканди»</h3>
+                  <div class="rating">★★★★☆ <span>(89)</span></div>
+                  <div class="product-price">
+                    <span class="price-current">76 300 ₽</span>
+                  </div>
+                  <div class="product-actions">
+                    <button class="btn-add">В корзину</button>
+                    <button class="btn-wishlist">♡</button>
+                  </div>
+                </div>
+              </div>
+              <div class="product-card" onclick="showProductPage()">
+                <div class="product-image">
+                  <img src="https://images.unsplash.com/photo-1563296801-c0e5c8f8f8f5?w=400&amp;h=300&amp;fit=crop" alt="Кухня">
+                </div>
+                <div class="product-content">
+                  <h3 class="product-title">Кухня «Лофт»</h3>
+                  <div class="rating">★★★★★ <span>(67)</span></div>
+                  <div class="product-price">
+                    <span class="price-current">156 000 ₽</span>
+                  </div>
+                  <div class="product-actions">
+                    <button class="btn-add">В корзину</button>
+                    <button class="btn-wishlist">♡</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pagination -->
+            <div style="display:flex;justify-content:center;gap:8px;margin-top:var(--spacing-lg)">
+              <button class="btn btn-outline btn-sm">← Назад</button>
+              <button class="btn btn-sm" style="background:var(--accent);color:white">1</button>
+              <button class="btn btn-outline btn-sm">2</button>
+              <button class="btn btn-outline btn-sm">3</button>
+              <button class="btn btn-outline btn-sm">Вперед →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCT PAGE ===== -->
+    <section id="product" class="page">
+      <div class="container">
+        <button class="btn btn-outline btn-sm" onclick="showPage(&#39;catalog&#39;)" style="margin:var(--spacing-md) 0">← Вернуться в каталог</button>
+        
+        <div class="product-detail">
+          <!-- Gallery -->
+          <div class="product-gallery">
+            <div class="gallery-main">
+              <img id="mainImage" src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=800&amp;h=600&amp;fit=crop" alt="Кухня Милана">
+              <button class="btn-3d" onclick="alert(&#39;3D-просмотр: интеграция с Sketchfab&#39;)">🔄 3D-просмотр</button>
+            </div>
+            <div class="gallery-thumbs">
+              <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=150&amp;h=150&amp;fit=crop" class="active" onclick="changeImage(this)">
+              <img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=150&amp;h=150&amp;fit=crop" onclick="changeImage(this)">
+              <img src="https://images.unsplash.com/photo-1556906781-9a8b7c8f3c8e?w=150&amp;h=150&amp;fit=crop" onclick="changeImage(this)">
+              <img src="https://images.unsplash.com/photo-1563296801-c0e5c8f8f8f5?w=150&amp;h=150&amp;fit=crop" onclick="changeImage(this)">
+            </div>
+          </div>
+
+          <!-- Info -->
+          <div class="product-info">
+            <h1>Кухня «Милана»</h1>
+            <div class="product-meta">
+              <span>Артикул: MIL-2026-001</span>
+              <span>•</span>
+              <span>Коллекция: Премиум</span>
+            </div>
+            <div class="rating">★★★★★ <span>(48 отзывов)</span></div>
+            <div class="product-price-large">89 900 ₽</div>
+            <div class="availability">✓ В наличии • Доставка 3-5 дней</div>
+
+            <div class="product-options">
+              <div class="option-group">
+                <span class="option-label">Цвет фасада</span>
+                <div class="option-values">
+                  <div class="color-option active" style="background:#f5f5f5" title="Белый"></div>
+                  <div class="color-option" style="background:#8a9a9a" title="Серый"></div>
+                  <div class="color-option" style="background:#d4c5b5" title="Бежевый"></div>
+                  <div class="color-option" style="background:#2d2d2d" title="Чёрный"></div>
+                </div>
+              </div>
+              <div class="option-group">
+                <span class="option-label">Размер</span>
+                <div class="option-values">
+                  <div class="option-value active">Прямая (2.4м)</div>
+                  <div class="option-value">Угловая (3.2м)</div>
+                  <div class="option-value">П-образная (4.5м)</div>
+                </div>
+              </div>
+              <div class="option-group">
+                <span class="option-label">Комплектация</span>
+                <div class="option-values">
+                  <div class="option-value active">Базовая</div>
+                  <div class="option-value">Стандарт + подсветка</div>
+                  <div class="option-value">Премиум + техника</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-actions-large">
+              <button class="btn btn-large" onclick="addToCart(&#39;Кухня «Милана»&#39;, 89900)">Добавить в корзину</button>
+              <button class="btn btn-outline btn-large">Заказать звонок</button>
+            </div>
+
+            <div style="background:var(--bg-secondary);padding:var(--spacing-md);border-radius:var(--radius-sm);font-size:0.95rem">
+              <strong>💡 Бесплатно:</strong> замер • дизайн-проект • доставка при заказе от 100 000 ₽
+            </div>
+          </div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="product-tabs">
+          <div class="tabs-nav">
+            <button class="tab-btn active" onclick="openTab(&#39;desc&#39;)">Описание</button>
+            <button class="tab-btn" onclick="openTab(&#39;specs&#39;)">Характеристики</button>
+            <button class="tab-btn" onclick="openTab(&#39;care&#39;)">Уход</button>
+            <button class="tab-btn" onclick="openTab(&#39;reviews&#39;)">Отзывы (48)</button>
+          </div>
+          
+          <div id="desc" class="tab-content active">
+            <p style="color:var(--text-secondary);line-height:1.8">
+              Кухня «Милана» — это воплощение современного минимализма и функциональности. 
+              Фасады из МДФ с эмалевым покрытием устойчивы к влаге и механическим повреждениям. 
+              Фурнитура Blum (Австрия) обеспечивает плавное и бесшумное закрывание ящиков. 
+              В комплектацию входит подсветка рабочей зоны, система органайзеров и выдвижные корзины.
+            </p>
+            <ul style="margin:var(--spacing-md) 0;padding-left:20px;color:var(--text-secondary)">
+              <li>• Фасады: МДФ + эмаль, толщина 19 мм</li>
+              <li>• Корпус: ЛДСП 16 мм, класс эмиссии E1</li>
+              <li>• Столешница: постформинг 38 мм, влагостойкая</li>
+              <li>• Фурнитура: петли и направляющие Blum с доводчиками</li>
+              <li>• Гарантия: 5 лет на все комплектующие</li>
+            </ul>
+          </div>
+          
+          <div id="specs" class="tab-content">
+            <table class="specs-table">
+              <tbody><tr><th>Материал фасадов</th><td>МДФ с эмалевым покрытием</td></tr>
+              <tr><th>Материал корпуса</th><td>ЛДСП 16 мм, класс E1</td></tr>
+              <tr><th>Столешница</th><td>Постформинг 38 мм, влагостойкая</td></tr>
+              <tr><th>Фурнитура</th><td>Blum (Австрия), с доводчиками</td></tr>
+              <tr><th>Размеры модулей</th><td>Ширина: 30-90 см, высота: 72-90 см</td></tr>
+              <tr><th>Цветовые решения</th><td>12 вариантов по каталогу RAL</td></tr>
+              <tr><th>Срок изготовления</th><td>14-21 рабочий день</td></tr>
+              <tr><th>Гарантия</th><td>5 лет</td></tr>
+            </tbody></table>
+          </div>
+          
+          <div id="care" class="tab-content">
+            <p style="color:var(--text-secondary);line-height:1.8">
+              <strong>Рекомендации по уходу:</strong><br><br>
+              • Протирайте фасады мягкой тканью с использованием средств для мебели без абразивов и растворителей.<br>
+              • Избегайте длительного воздействия влаги на стыки и кромки.<br>
+              • Не размещайте горячую посуду непосредственно на столешнице — используйте подставки.<br>
+              • Проверяйте и подтягивайте крепления фурнитуры раз в 6 месяцев.<br>
+              • При попадании агрессивных жидкостей (вино, кофе, сок) удаляйте их сразу.<br><br>
+              <strong>Что не рекомендуется:</strong><br>
+              × Использовать абразивные губки и порошки<br>
+              × Оставлять мокрые тряпки на поверхности надолго<br>
+              × Размещать источники тепла ближе 30 см от фасадов
+            </p>
+          </div>
+          
+          <div id="reviews" class="tab-content">
+            <div class="reviews-grid" style="grid-template-columns:1fr">
+              <div class="review-card">
+                <div class="review-header">
+                  <div class="review-avatar">А</div>
+                  <div class="review-info">
+                    <h4>Анна К.</h4>
+                    <p>12 марта 2026</p>
+                  </div>
+                  <div class="rating" style="margin-left:auto">★★★★★</div>
+                </div>
+                <p class="review-text">Кухня просто шикарная! Качество на высоте, все детали подогнаны идеально. Особенно радует подсветка — очень удобно готовить вечером. Спасибо команде Арбеково!</p>
+              </div>
+              <div class="review-card">
+                <div class="review-header">
+                  <div class="review-avatar">М</div>
+                  <div class="review-info">
+                    <h4>Мария В.</h4>
+                    <p>28 февраля 2026</p>
+                  </div>
+                  <div class="rating" style="margin-left:auto">★★★★★</div>
+                </div>
+                <p class="review-text">Заказывали угловую версию. Менеджер помогла оптимально распланировать пространство. Сборка заняла один день, мастера аккуратные. Рекомендую!</p>
+              </div>
+            </div>
+            <button class="btn btn-outline" style="margin-top:var(--spacing-md)">Показать все отзывы</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INFO PAGES (About, Services, Delivery, Contacts) ===== -->
+    <section id="about" class="page">
+      <div class="container">
+        <h1 class="section-title" style="margin-top:var(--spacing-lg)">О компании</h1>
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>🏭 Наше производство</h3>
+            <p style="color:var(--text-secondary);margin:var(--spacing-sm) 0">Собственный цех площадью 1200 м² в г. Пенза. Современное оборудование Homag и Biesse позволяет добиться идеальной точности распила и кромления.</p>
+            <ul>
+              <li>Полный цикл: от раскроя до упаковки</li>
+              <li>Контроль качества на каждом этапе</li>
+              <li>Экологичные материалы с сертификатами</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h3>🎯 Наша миссия</h3>
+            <p style="color:var(--text-secondary);margin:var(--spacing-sm) 0">Создавать кухни, которые становятся сердцем дома — функциональные, красивые и долговечные. Мы верим, что качественный интерьер меняет качество жизни.</p>
+            <ul>
+              <li>Индивидуальный подход к каждому клиенту</li>
+              <li>Прозрачное ценообразование без скрытых платежей</li>
+              <li>Постпродажная поддержка и сервис</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="page">
+      <div class="container">
+        <h1 class="section-title" style="margin-top:var(--spacing-lg)">Наши услуги</h1>
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>📐 Бесплатный замер</h3>
+            <p style="color:var(--text-secondary)">Наш специалист приедет в удобное время, сделает точные замеры, учтёт коммуникации и особенности помещения. Результат — точная смета без сюрпризов.</p>
+          </div>
+          <div class="info-card">
+            <h3>🔧 Профессиональная сборка</h3>
+            <p style="color:var(--text-secondary)">Монтаж выполняют сертифицированные мастера с опытом от 5 лет. Используем профессиональный инструмент, убираем за собой мусор.</p>
+          </div>
+          <div class="info-card">
+            <h3>🚚 Доставка и подъём</h3>
+            <p style="color:var(--text-secondary)">Доставка по Пензе и области. Подъём на этаж, занос в помещение. При заказе от 100 000 ₽ — доставка бесплатно.</p>
+          </div>
+          <div class="info-card">
+            <h3>♻️ Вывоз старой мебели</h3>
+            <p style="color:var(--text-secondary)">Демонтируем и вывезем старую кухню. Экологичная утилизация материалов. Услуга доступна при заказе новой кухни.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="delivery" class="page">
+      <div class="container">
+        <h1 class="section-title" style="margin-top:var(--spacing-lg)">Доставка и оплата</h1>
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>🚚 Условия доставки</h3>
+            <ul>
+              <li>Пенза и пригород: 1 500 ₽ (бесплатно от 100 000 ₽)</li>
+              <li>Пензенская область: от 30 ₽/км</li>
+              <li>Срок: 3-5 рабочих дней после готовности</li>
+              <li>Подъём на этаж: от 500 ₽ (зависит от наличия лифта)</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h3>💳 Способы оплаты</h3>
+            <ul>
+              <li>Наличные при получении</li>
+              <li>Банковская карта (онлайн и терминал)</li>
+              <li>Безналичный расчёт для юр. лиц</li>
+              <li>Рассрочка 0% до 12 месяцев (через Тинькофф)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="page">
+      <div class="container">
+        <h1 class="section-title" style="margin-top:var(--spacing-lg)">Контакты</h1>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>Адрес шоу-рума</strong><br>
+                г. Пенза, ул. Московская, 120, ТЦ «Арбеково», 2 этаж
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <strong>Телефон</strong><br>
+                <a href="tel:+78412999999" style="color:var(--accent)">+7 (8412) 99-99-99</a><br>
+                <span style="color:var(--text-light);font-size:0.9rem">Ежедневно: 9:00 — 20:00</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <strong>Email</strong><br>
+                <a href="mailto:info@arbekovo-kitchen.ru" style="color:var(--accent)">info@arbekovo-kitchen.ru</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🗺️</div>
+              <div>
+                <strong>Мы на карте</strong><br>
+                <div style="background:var(--bg-tertiary);height:200px;border-radius:var(--radius-sm);margin-top:8px;display:grid;place-items:center;color:var(--text-light)">
+                  🗺️ Интерактивная карта (интеграция с Яндекс.Картами)
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <form class="contact-form" onsubmit="event.preventDefault(); alert(&#39;Спасибо! Мы свяжемся с вами в течение 15 минут.&#39;);">
+            <h3>Заказать звонок</h3>
+            <p style="color:var(--text-secondary);margin:var(--spacing-sm) 0">Оставьте контакты — менеджер перезвонит в течение 15 минут</p>
+            <div class="form-group">
+              <label>Ваше имя *</label>
+              <input type="text" class="form-control" required="" placeholder="Иван">
+            </div>
+            <div class="form-group">
+              <label>Телефон *</label>
+              <input type="tel" class="form-control" required="" placeholder="+7 (___) ___-__-__">
+            </div>
+            <div class="form-group">
+              <label>Комментарий</label>
+              <textarea class="form-control" placeholder="Например: интересуюсь кухней «Милана»"></textarea>
+            </div>
+            <button type="submit" class="btn" style="width:100%">Отправить заявку</button>
+            <p style="font-size:0.85rem;color:var(--text-light);margin-top:12px">
+              Нажимая кнопку, вы соглашаетесь с <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" style="color:var(--accent)">политикой конфиденциальности</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="color:white;margin-bottom:var(--spacing-sm)">
+            <div class="logo-icon">КА</div>
+            <span>Кухни Арбеково</span>
+          </div>
+          <p>Премиум кухни на заказ в Пензе и области. Индивидуальный дизайн, европейские материалы, гарантия 5 лет.</p>
+          <div style="display:flex;gap:12px;margin-top:var(--spacing-sm)">
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.15);display:grid;place-items:center">VK</a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.15);display:grid;place-items:center">TG</a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.15);display:grid;place-items:center">WA</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-title">Каталог</div>
+          <div class="footer-links">
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" onclick="showPage(&#39;catalog&#39;)">Все кухни</a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" onclick="filterByCategory(&#39;кухня&#39;)">Кухни</a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" onclick="filterByCategory(&#39;гостиная&#39;)">Гостиные</a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" onclick="filterByCategory(&#39;спальня&#39;)">Спальни</a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" onclick="filterByCategory(&#39;детская&#39;)">Детские</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-title">Клиентам</div>
+          <div class="footer-links">
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" onclick="showPage(&#39;delivery&#39;)">Доставка и оплата</a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" onclick="showPage(&#39;services&#39;)">Услуги</a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" onclick="showPage(&#39;about&#39;)">О компании</a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#">Гарантия</a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#">Вопросы и ответы</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-title">Контакты</div>
+          <div class="footer-links">
+            <a href="tel:+78412999999">+7 (8412) 99-99-99</a>
+            <a href="mailto:info@arbekovo-kitchen.ru">info@arbekovo-kitchen.ru</a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" onclick="showPage(&#39;contacts&#39;)">г. Пенза, ул. Московская, 120</a>
+            <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#">Режим работы: 9:00 — 20:00</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Кухни Арбеково. Все права защищены. • <a href="file:///M:/24%D0%9A%D0%98%D0%A04/%D0%B1%D0%B0%D0%B6%D0%B5%D0%BD%D0%BA%D0%B0/www/index.html#" style="color:var(--accent)">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    // Page navigation
+    function showPage(pageId) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById(pageId).classList.add('active');
+      document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+      event?.target?.classList?.add('active');
+      window.scrollTo(0, 0);
+    }
+
+    function showProductPage() {
+      showPage('product');
+    }
+
+    function filterByCategory(category) {
+      showPage('catalog');
+      // In real app: apply filter logic here
+      console.log(`Filter by: ${category}`);
+    }
+
+    // Product gallery
+    function changeImage(thumb) {
+      document.querySelectorAll('.gallery-thumbs img').forEach(img => img.classList.remove('active'));
+      thumb.classList.add('active');
+      document.getElementById('mainImage').src = thumb.src.replace('150&h=150', '800&h=600');
+    }
+
+    // Tabs
+    function openTab(tabId) {
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+      event.target.classList.add('active');
+      document.getElementById(tabId).classList.add('active');
+    }
+
+    // Cart
+    function addToCart(name, price) {
+      // Simple animation feedback
+      const btn = event.target;
+      const originalText = btn.textContent;
+      btn.textContent = '✓ Добавлено';
+      btn.style.background = '#4caf50';
+      setTimeout(() => {
+        btn.textContent = originalText;
+        btn.style.background = '';
+        alert(`✓ ${name}\nДобавлен в корзину за ${price.toLocaleString('ru-RU')} ₽`);
+      }, 1000);
+    }
+
+    // Mobile menu toggle (simplified)
+    document.querySelector('.mobile-toggle')?.addEventListener('click', function() {
+      const nav = document.querySelector('.nav');
+      nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+      if (nav.style.display === 'flex') {
+        nav.style.flexDirection = 'column';
+        nav.style.position = 'absolute';
+        nav.style.top = '70px';
+        nav.style.left = '0';
+        nav.style.right = '0';
+        nav.style.background = 'white';
+        nav.style.padding = '20px';
+        nav.style.boxShadow = 'var(--shadow)';
+      }
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        if (this.getAttribute('href') !== '#') {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+
+    // Initialize: set first nav link as active
+    document.querySelector('.nav-link').classList.add('active');
+  </script>
+
+</body></html>
